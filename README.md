@@ -1,84 +1,49 @@
-<p align="center">
-  <img src="./AhhhT.png" width="116" alt="AhhhT">
-</p>
+<p align="center"><img src="./AhhhT.png" width="108" alt="AhhhT"></p>
 <h1 align="center">AhhhTranslate</h1>
+<p align="center"><strong>Your games. Your language.</strong><br>Free offline screen translation from English into 49 languages.</p>
 <p align="center">
-  <strong>Czytaj angielskie dialogi i zadania po polsku bez przełączania okien.</strong><br>
-  Translate English text on your screen as you play.
+<a href="https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/download/v4.6.0/AhhhTranslate-4.6.0-Windows-x64.zip"><img alt="Download 4.6.0 for Windows x64" src="https://img.shields.io/badge/Download_4.6.0-Windows_x64-36d8bf?style=for-the-badge"></a>
+<a href="https://ko-fi.com/ahhht"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-6ed5ff?style=for-the-badge"></a>
+<a href="https://buycoffee.to/ahhh"><img alt="BuyCoffee" src="https://img.shields.io/badge/BuyCoffee-ffcf60?style=for-the-badge"></a>
 </p>
-<p align="center">
-  <a href="https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/tag/v4.5.2"><img alt="Download / Pobierz 4.5.2" src="https://img.shields.io/badge/Pobierz%20%2F%20Download-4.5.2-36d8bf?style=for-the-badge"></a>
-  <a href="https://buycoffee.to/ahhh"><img alt="Postaw mi kawę / Buy me a coffee" src="https://img.shields.io/badge/Postaw%20mi%20kaw%C4%99-Buy%20me%20a%20coffee-ffcf60?style=for-the-badge"></a>
-</p>
-<p align="center">Windows 64-bit · 119 MB · <a href="#polski">Polski</a> · <a href="#english">English</a></p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=1qVsQNTTpPs"><img src="./demo.jpg" width="760" alt="AhhhTranslate w Path of Exile 2 — kliknij, aby obejrzeć film"></a><br>
-  <a href="https://www.youtube.com/watch?v=1qVsQNTTpPs"><strong>▶ Zobacz, jak działa program · Watch the demo in Polish</strong></a>
-</p>
-
-## Polski
-
-AhhhTranslate rozpoznaje angielski tekst na ekranie i wyświetla tłumaczenie w miejscu oryginału. Wersja 4.5.2 automatycznie odświeża napisy do chwili wyłączenia nakładki.
-
-### ✨ Funkcje
-
-- Tłumaczenie ekranu w czasie rzeczywistym
-- Tłumaczenie zaznaczonego obszaru lub całego ekranu
-- 49 języków docelowych
-- Własne skróty klawiaturowe i przyciski pada
-- Tłumaczenie offline po zainstalowaniu modelu
-- Model angielsko-polski w zestawie
-- Brak ingerencji w pliki gry
-
-### Jak zacząć
-
-1. [Otwórz wydanie 4.5.2](https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/tag/v4.5.2). W sekcji **Assets** wybierz **AhhhTranslate-4.5.2-Windows-x64.zip**.
-2. Rozpakuj cały ZIP i uruchom **AhhhTranslate-4.5.2.exe**. Zostaw foldery `Models` i `runtime` obok pliku EXE.
-3. Wybierz język, pobierz model, jeśli go brakuje, kliknij myszą **Włącz program** i wróć do gry.
-
-| Domyślny skrót | Działanie |
-| --- | --- |
-| **F5** | Zaznacz myszą obszar do tłumaczenia. |
-| **Shift + F5** | Tłumacz cały ekran. |
-
-Naciśnij ten sam skrót ponownie, żeby ukryć napisy i zatrzymać odczyt. W ustawieniach możesz przypisać klawisze lub przyciski pada. W filmie używam własnych skrótów **Z** i **D**.
-
-Program wymaga funkcji rozpoznawania angielskiego tekstu w Windows (OCR). Jeśli nakładka się nie pojawia, spróbuj uruchomić grę w oknie bez ramek.
-
-> AhhhTranslate jest niezależnym, darmowym translatorem ekranu. Nie modyfikuje plików gry ani nie ingeruje w pamięć jej procesu. Przed użyciem sprawdź zasady dotyczące aplikacji zewnętrznych obowiązujące w danej grze.
-
-**[☕ Postaw mi kawę](https://buycoffee.to/ahhh)**, jeśli chcesz wesprzeć rozwój programu. Wsparcie jest dobrowolne.
+<p align="center"><a href="#english">English</a> · <a href="#polski">Polski</a> · <a href="https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/tag/v4.6.0">Release notes</a> · ZIP 119 MB</p>
+<p align="center"><a href="https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/download/v4.6.0/AhhhTranslate-4.6.0-EN.mp4"><img src="./demo-en.jpg" width="740" alt="Download the English video demo"></a><br><a href="https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/download/v4.6.0/AhhhTranslate-4.6.0-EN.mp4"><strong>▶ Download the English demo (MP4, 68 seconds)</strong></a></p>
 
 ## English
 
-AhhhTranslate reads English text on your screen and displays the translation over the original. Version 4.5.2 automatically refreshes translations until you turn the overlay off.
-
-### ✨ Features
-
-- Real-time screen translation
-- Selected area or full-screen translation
-- 49 target languages
-- Custom keyboard and controller shortcuts
-- Offline translation once the model is installed
-- English-to-Polish language model included
-- No game file modifications
+AhhhTranslate overlays translated text on a game or application. Select one dialogue box with **F5**, or press **Shift + F5** for the whole screen. Press the same shortcut again to stop capturing. Both shortcuts can be reassigned to keyboard or controller buttons.
 
 ### Getting started
 
-1. [Open release 4.5.2](https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/tag/v4.5.2). Under **Assets**, choose **AhhhTranslate-4.5.2-Windows-x64.zip**.
-2. Extract the entire archive and run **AhhhTranslate-4.5.2.exe**. Keep the `Models` and `runtime` folders next to the executable.
-3. Choose a language, download the model if needed, click **Włącz program** to turn the app on, then return to the game.
+1. Download [AhhhTranslate-4.6.0-Windows-x64.zip](https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/download/v4.6.0/AhhhTranslate-4.6.0-Windows-x64.zip) and extract the entire folder.
+2. Run `AhhhTranslate-4.6.0.exe` on Windows x64 with English OCR available.
+3. **Translate to** sets the language of the captions. English is the source. Pick one of 49 targets. Polish is included. Select **Download** if your model is missing.
+4. The app opens in English on first use. The menu switches to your translation language once its language pack is available.
+5. Click **Turn on** and return to your game. Try borderless windowed mode if the overlay is hidden.
 
-| Default shortcut | Action |
-| --- | --- |
-| **F5** | Drag to select a region. |
-| **Shift + F5** | Translate the entire screen. |
+<p align="center"><img width="520" src="./menu-en.png" alt="English welcome screen with one language selector"></p>
 
-Press the same shortcut again to hide the overlay and stop screen capture. You can assign keyboard shortcuts or controller buttons. The demo uses custom bindings **Z** and **D**.
+The app remembers your last installed selection. Stop the overlay before changing languages, then turn the app back on.
 
-Windows OCR for English is required. If the overlay does not appear, try borderless windowed mode.
+Translation runs locally after model installation. Images and recognized text stay on your computer. Machine translation and text recognition can make mistakes.
 
-> AhhhTranslate is a free, independent screen translator. It does not modify game files or access game process memory. Check each game’s rules on third-party applications before use.
+> Version 4.6.0 captures the selected area or screen repeatedly until stopped. Check each game's rules on third-party overlays and continuous capture before use. AhhhTranslate does not modify game files or read game process memory.
 
-**[☕ Buy me a coffee](https://buycoffee.to/ahhh)** if you’d like to support development. Contributions are optional.
+## Polski
+
+AhhhTranslate tłumaczy angielski tekst bezpośrednio na ekranie. **F5** pozwala zaznaczyć obszar myszą, a **Shift + F5** uruchamia tłumaczenie całego ekranu. Ten sam skrót zatrzymuje odczyt. Możesz przypisać inne klawisze lub przyciski pada.
+
+### Pierwsze uruchomienie
+
+1. [Pobierz program](https://github.com/Ahhh-oss-tech/AhhhTranslate/releases/download/v4.6.0/AhhhTranslate-4.6.0-Windows-x64.zip), rozpakuj cały ZIP i uruchom `AhhhTranslate-4.6.0.exe`. Wymagany jest 64-bitowy Windows z funkcją rozpoznawania tekstu angielskiego (OCR).
+2. W polu **Translate to** wybierz jeden z 49 języków. Polski model jest w paczce. Pozostałe pobierzesz przyciskiem **Pobierz**.
+3. Menu przełączy się na wybrany język po zainstalowaniu pakietu. Polski jest dostępny od razu.
+4. Kliknij **Włącz program** i wróć do gry. Jeśli nakładka się nie pojawia, spróbuj trybu okna bez ramek.
+
+Przy pierwszym uruchomieniu program wyświetla menu po angielsku. Później zapamiętuje wybrany język z zainstalowanym pakietem. Przed zmianą języka zatrzymaj nakładkę, a później ponownie włącz program.
+
+Tłumaczenie po instalacji modelu działa offline. Obraz i rozpoznany tekst pozostają na komputerze. Rozpoznawanie tekstu i tłumaczenie maszynowe mogą zawierać błędy.
+
+> AhhhTranslate jest niezależnym, darmowym translatorem ekranu. Nie modyfikuje plików gry ani nie ingeruje w pamięć jej procesu. Przed użyciem sprawdź zasady dotyczące aplikacji zewnętrznych obowiązujące w danej grze. Wersja 4.6.0 odczytuje ekran wielokrotnie, aż do zatrzymania tłumaczenia.
+
+[Polski film o wersji 4.5.2](https://www.youtube.com/watch?v=1qVsQNTTpPs) · [☕ Ko-fi](https://ko-fi.com/ahhht) · [☕ BuyCoffee](https://buycoffee.to/ahhh)
